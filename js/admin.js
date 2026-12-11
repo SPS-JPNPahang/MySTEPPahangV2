@@ -184,10 +184,10 @@ const Admin = (function () {
 
     // Buka tab dahulu supaya tidak disekat oleh pelayar
     const tab = window.open('', '_blank');
-    if (tab) tab.document.write('<p style="font-family:sans-serif;padding:24px">Menjana permit, sila tunggu...</p>');
+    if (tab) tab.document.write('<div style="font-family:sans-serif;padding:32px;max-width:520px;line-height:1.6"><h2 style="margin:0 0 8px">Permit sedang dijana.</h2><p>Jika beberapa pengguna mencetak serentak, proses ini mungkin mengambil masa sehingga 1–2 minit.</p><p><b>Jangan tutup tab ini;</b> PDF akan terbuka sendiri.</p></div>');
 
     const btn = $('btnSahkanCetak');
-    setBusy(btn, true, 'Menjana PDF...');
+    setBusy(btn, true, 'Menjana permit PDF, sila tunggu. Terima kasih atas kesabaran anda.');
     const res = await callApi('cetak', {
       token: s.token,
       noPermit: rekodCetak.noPermit,
