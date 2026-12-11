@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Permit Mengajar MySTEP Pahang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/izitoast@1.4.0/dist/css/iziToast.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ================= MENU SISI ================= -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo-wrap"><img src="ImejJPNPutih.png" alt="Logo JPN Pahang"></div>
+      <div class="brand-name">Permit<span class="dot">.</span>MySTEP</div>
+      <div class="brand-sub">JPN Pahang</div>
+    </div>
+    <nav class="nav">
+      <button class="nav-link" data-view="intro"><i class="ti ti-home-2"></i><span>Pengenalan</span></button>
+      <button class="nav-link" data-view="manual"><i class="ti ti-book-2"></i><span>Manual MySTEP</span></button>
+      <button class="nav-link" data-view="borang"><i class="ti ti-forms"></i><span>Borang Permohonan</span></button>
+      <button class="nav-link" data-view="admin"><i class="ti ti-shield-lock"></i><span>Pentadbir Sistem</span></button>
+    </nav>
+    <div class="sidebar-foot">Sektor Pengurusan Sekolah</div>
+  </aside>
+
+  <!-- ================= KANDUNGAN ================= -->
+  <main class="main">
+    <svg class="deco" width="320" height="320" aria-hidden="true">
+      <circle class="spin" cx="160" cy="160" r="110" fill="none" stroke="#FDBA74" stroke-width="22" stroke-dasharray="80 40"/>
+      <circle cx="80" cy="250" r="34" fill="#FFEDD5"/>
+    </svg>
+
+    <!-- ========== PENGENALAN ========== -->
+    <section id="view-intro" class="view">
+      <div class="hero">
+        <h1>Mohon permit mengajar<span class="dot">.</span></h1>
+        <p class="lead">Portal rasmi permohonan Permit Mengajar bagi program Latihan Mengajar KPM untuk negeri Pahang.</p>
+        <button class="btn btn-dark" data-go="borang">Mula memohon <i class="ti ti-arrow-right"></i></button>
+      </div>
+
+      <div class="bento">
+        <div class="card card-lg">
+          <div class="card-icon"><i class="ti ti-briefcase"></i></div>
+          <h3>Mengenai MySTEP</h3>
+          <p>MySTEP (Short-term Employment Programme) ialah inisiatif kerajaan untuk memberi peluang pekerjaan jangka pendek di Sektor Awam dan Syarikat Berkaitan Kerajaan (GLC) kepada warganegara Malaysia. Peserta mendapat pengalaman kerja untuk meningkatkan kebolehpasaran mereka.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="ti ti-list-numbers"></i></div>
+          <h3>Cara memohon</h3>
+          <ol class="steps">
+            <li>Buka tab <b>Borang Permohonan</b>.</li>
+            <li>Lengkapkan semua maklumat yang diperlukan.</li>
+            <li>Pastikan semua dokumen sokongan lengkap.</li>
+            <li>Hantar dan simpan No Permit anda.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="ti ti-shield-check"></i></div>
+          <h3>Pentadbir</h3>
+          <p>JPN dan PPD log masuk melalui tab <b>Pentadbir Sistem</b> untuk menyemak permohonan dan mencetak permit.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MANUAL ========== -->
+    <section id="view-manual" class="view hidden">
+      <div class="hero">
+        <h1>Manual dan panduan<span class="dot">.</span></h1>
+        <p class="lead">Carta alir, manual dan borang berkaitan bayaran permit.</p>
+      </div>
+
+      <div class="bento">
+        <div class="card">
+          <div class="card-icon"><i class="ti ti-route"></i></div>
+          <h3>Manual MySTEP</h3>
+          <p>Carta alir proses permohonan Permit Mengajar MySTEP.</p>
+          <a class="btn btn-dark" href="https://sps-jpnpahang.github.io/MySTEP-CartaAlir/" target="_blank" rel="noopener noreferrer">Buka manual <i class="ti ti-external-link"></i></a>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="ti ti-file-download"></i></div>
+          <h3>Borang pengesahan pembayaran</h3>
+          <p>Muat turun, lengkapkan dan kepilkan bersama kiriman wang atau wang pos.</p>
+          <a class="btn btn-dark" href="https://drive.google.com/file/d/1teyA00s1tO7c1SM7SpclcuNxCI9fq1OB/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Muat turun (PDF) <i class="ti ti-download"></i></a>
+        </div>
+        <div class="card card-lg card-warn">
+          <div class="card-icon warn"><i class="ti ti-alert-triangle"></i></div>
+          <h3>Peringatan penting</h3>
+          <p>Kiriman wang tunai adalah <b>DILARANG SAMA SEKALI</b>. Pemohon yang mengirim wang tunai <b>TIDAK AKAN DILAYAN</b>.</p>
+          <div class="fee">
+            <div><span>Fi proses</span><b>RM10.00</b></div>
+            <div><span>Permit Mengajar</span><b>RM30.00</b></div>
+            <div class="fee-total"><span>Jumlah</span><b>RM40.00</b></div>
+          </div>
+          <p class="muted">Kiriman Wang atau Wang Pos boleh didapati di pejabat pos berhampiran.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BORANG ========== -->
+    <section id="view-borang" class="view hidden">
+      <div class="hero">
+        <h1>Borang permohonan<span class="dot">.</span></h1>
+        <p class="lead">Sila lengkapkan borang di bawah. Pastikan semua maklumat adalah tepat.</p>
+      </div>
+
+      <!-- Paparan berjaya -->
+      <div id="borangBerjaya" class="card success-card hidden">
+        <div class="success-icon"><i class="ti ti-circle-check"></i></div>
+        <h2>Permohonan berjaya dihantar</h2>
+        <p>No Permit anda:</p>
+        <div class="permit-no" id="noPermitBaru">-</div>
+        <p class="muted">Simpan nombor ini untuk rujukan. Permit akan dicetak oleh PPD daerah anda.</p>
+        <button class="btn btn-ghost" id="btnBorangBaru"><i class="ti ti-plus"></i> Permohonan baharu</button>
+      </div>
+
+      <form id="borangForm" class="form" novalidate>
+
+        <div class="card steps-card">
+          <h3><i class="ti ti-route"></i> Proses permit mengajar</h3>
+          <ol class="steps">
+            <li>Guru MySTEP mengisi borang atas talian.</li>
+            <li>Membuat pembayaran fi permit mengajar.</li>
+            <li>PPD mencetak permit mengajar dan melekatkan gambar di permit (Jadual Kedua).</li>
+            <li>Pengesahan dan kebenaran daripada Penolong Pendaftar Guru di daerah.</li>
+            <li>Salinan permit mengajar diserahkan kepada guru MySTEP.</li>
+          </ol>
+        </div>
+
+        <!-- Bahagian 1 -->
+        <div class="card">
+          <div class="sec-head"><span class="sec-no">1</span><h3>Senarai semak</h3></div>
+          <p class="hint">P.U.(A) 258: Pastikan pemohon telah melengkapkan semua dokumen beserta salinan dokumen yang diperlukan. <span class="req">*</span></p>
+          <div class="checks" id="senaraiSemak">
+            <label class="check"><input type="checkbox" value="JADUAL PERTAMA - PERMOHONAN BAGI PERMIT MENGAJAR [Subperaturan 3(1)]"><span>Jadual Pertama – Permohonan bagi Permit Mengajar [Subperaturan 3(1)]</span></label>
+            <label class="check"><input type="checkbox" value="BORANG A : BAHAGIAN 1 : MAKLUMAT PEMOHON"><span>Borang A: Bahagian 1: Maklumat Pemohon</span></label>
+            <label class="check"><input type="checkbox" value="BORANG A : BAHAGIAN 2 : AKUAN OLEH PEMOHON"><span>Borang A: Bahagian 2: Akuan oleh Pemohon</span></label>
+            <label class="check"><input type="checkbox" value="BORANG LAPORAN KESIHATAN"><span>Borang Laporan Kesihatan</span></label>
+            <label class="check"><input type="checkbox" value="SALINAN KAD PENGENALAN"><span>Salinan Kad Pengenalan</span></label>
+            <label class="check"><input type="checkbox" value="SALINAN KAD MATRIK IPT"><span>Salinan Kad Matrik IPT</span></label>
+            <label class="check"><input type="checkbox" value="SALINAN SIJIL PELAJARAN MALAYSIA"><span>Salinan Sijil Pelajaran Malaysia</span></label>
+          </div>
+          <div class="err" data-err="senaraiSemak"></div>
+
+          <div class="field">
+            <label>Tempoh sah permit <span class="req">*</span></label>
+            <label class="check check-inline"><input type="radio" name="tempoh" id="tempoh" value="12"><span>12 bulan</span></label>
+            <div class="err" data-err="tempoh"></div>
+          </div>
+        </div>
+
+        <!-- Bahagian 2 -->
+        <div class="card">
+          <div class="sec-head"><span class="sec-no">2</span><h3>Maklumat pemohon</h3></div>
+          <div class="grid2">
+            <div class="field">
+              <label for="email">E-mel <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-mail"></i><input type="email" id="email" placeholder="nama@moe-dl.edu.my"></div>
+              <div class="err" data-err="email"></div>
+            </div>
+            <div class="field">
+              <label for="nama">Nama penuh pemohon <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-user"></i><input type="text" id="nama" class="upper" placeholder="HURUF BESAR SAHAJA"></div>
+              <div class="err" data-err="nama"></div>
+            </div>
+            <div class="field">
+              <label for="mykad">No MyKad <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-id"></i><input type="text" id="mykad" inputmode="numeric" maxlength="12" placeholder="Tanpa sempang"></div>
+              <div class="err" data-err="mykad"></div>
+            </div>
+            <div class="field">
+              <label for="telefon">No telefon genggam <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-phone"></i><input type="text" id="telefon" inputmode="numeric" placeholder="0123456789"></div>
+              <div class="err" data-err="telefon"></div>
+            </div>
+            <div class="field full">
+              <label for="alamat">Alamat tetap <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-map-pin"></i><textarea id="alamat" rows="2" class="upper"></textarea></div>
+              <div class="err" data-err="alamat"></div>
+            </div>
+            <div class="field full">
+              <label for="institusi">Nama institusi pengajian <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-school"></i><input type="text" id="institusi" class="upper" placeholder="Nama penuh institusi pengajian"></div>
+              <div class="err" data-err="institusi"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bahagian 3 -->
+        <div class="card">
+          <div class="sec-head"><span class="sec-no">3</span><h3>Sekolah dan tempoh bertugas</h3></div>
+          <div class="grid2">
+            <div class="field">
+              <label for="daerah">Daerah <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-map-2"></i>
+                <select id="daerah">
+                  <option value="">Pilih daerah sekolah</option>
+                  <option>BENTONG</option><option>BERA</option><option>CAMERON HIGHLANDS</option>
+                  <option>JERANTUT</option><option>KUANTAN</option><option>LIPIS</option>
+                  <option>MARAN</option><option>PEKAN</option><option>RAUB</option>
+                  <option>ROMPIN</option><option>TEMERLOH</option>
+                </select>
+              </div>
+              <div class="err" data-err="daerah"></div>
+            </div>
+            <div class="field">
+              <label for="kategori">Kategori sekolah <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-category"></i>
+                <select id="kategori">
+                  <option value="">Pilih kategori</option>
+                  <option>RENDAH</option><option>MENENGAH</option>
+                </select>
+              </div>
+              <div class="err" data-err="kategori"></div>
+            </div>
+            <div class="field full">
+              <label for="sekolah">Nama sekolah <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-building"></i><input type="text" id="sekolah" class="upper" placeholder="Guna singkatan SK / SMK"></div>
+              <div class="err" data-err="sekolah"></div>
+            </div>
+            <div class="field">
+              <label for="tarikhMula">Tarikh mula bertugas <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-calendar"></i><input type="date" id="tarikhMula"></div>
+              <div class="err" data-err="tarikhMula"></div>
+            </div>
+            <div class="field">
+              <label for="tarikhTamat">Tarikh tamat bertugas <span class="req">*</span></label>
+              <div class="input"><i class="ti ti-calendar-due"></i><input type="date" id="tarikhTamat"></div>
+              <div class="err" data-err="tarikhTamat"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bahagian 4 -->
+        <div class="card">
+          <div class="sec-head"><span class="sec-no">4</span><h3>Permit kerja <span class="opt">(jika berkenaan)</span></h3></div>
+          <div class="grid2">
+            <div class="field">
+              <label for="noPermitKerja">No permit kerja</label>
+              <div class="input"><i class="ti ti-file-certificate"></i><input type="text" id="noPermitKerja" placeholder="Biarkan kosong jika tiada"></div>
+            </div>
+            <div class="field">
+              <label for="tarikhPermitKerja">Tarikh kesahan permit kerja</label>
+              <div class="input"><i class="ti ti-calendar"></i><input type="date" id="tarikhPermitKerja"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bahagian 5 -->
+        <div class="card">
+          <div class="sec-head"><span class="sec-no">5</span><h3>Perakuan pemohon</h3></div>
+          <p class="hint">Saya dengan ini mengaku bahawa semua maklumat yang diberikan dalam borang permohonan permit mengajar ini adalah benar, lengkap dan tepat mengikut pengetahuan saya. Saya faham bahawa sebarang maklumat yang tidak benar atau palsu boleh menyebabkan permohonan ini ditolak atau permit yang diberikan dibatalkan. Saya juga bersetuju untuk mematuhi semua syarat dan peraturan yang ditetapkan oleh pihak berkuasa berkaitan.</p>
+          <label class="check"><input type="checkbox" id="persetujuan" value="SAYA DENGAN INI MENGESAHKAN BAHAWA SEMUA MAKLUMAT DI ATAS ADALAH BENAR DAN SAYA BERSETUJU DENGAN PERAKUAN INI"><span>Saya dengan ini mengesahkan bahawa semua maklumat di atas adalah benar dan saya bersetuju dengan perakuan ini. <span class="req">*</span></span></label>
+          <div class="err" data-err="persetujuan"></div>
+        </div>
+
+        <div class="form-actions">
+          <button type="reset" class="btn btn-ghost"><i class="ti ti-eraser"></i> Kosongkan</button>
+          <button type="submit" class="btn btn-dark" id="btnHantar">Hantar permohonan <i class="ti ti-send"></i></button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ========== LOG MASUK ========== -->
+    <section id="view-login" class="view hidden">
+      <div class="login-wrap">
+        <div class="card login-card">
+          <div class="login-icon"><i class="ti ti-shield-lock"></i></div>
+          <h2>Akses pentadbir</h2>
+          <p class="muted">JPN dan PPD sahaja</p>
+          <form id="loginForm" novalidate>
+            <div class="field">
+              <label for="loginId">ID pentadbir</label>
+              <div class="input"><i class="ti ti-user"></i><input type="text" id="loginId" autocomplete="username"></div>
+            </div>
+            <div class="field">
+              <label for="loginPw">Kata laluan</label>
+              <div class="input"><i class="ti ti-lock"></i><input type="password" id="loginPw" autocomplete="current-password"></div>
+            </div>
+            <div class="err" id="loginErr"></div>
+            <button type="submit" class="btn btn-dark btn-block" id="btnLogin">Log masuk <i class="ti ti-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DASHBOARD ========== -->
+    <section id="view-admin" class="view hidden">
+      <div class="dash-head">
+        <div>
+          <h1>Dashboard<span class="dot">.</span></h1>
+          <p class="lead" id="userLabel">-</p>
+        </div>
+        <div class="dash-actions">
+          <button class="btn btn-ghost" id="btnRefresh"><i class="ti ti-refresh"></i> Muat semula</button>
+          <button class="btn btn-danger" id="btnLogout"><i class="ti ti-logout"></i> Log keluar</button>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="stat-icon"><i class="ti ti-file-text"></i></div><div><span>Jumlah permohonan</span><b id="statApps">0</b></div></div>
+        <div class="stat"><div class="stat-icon"><i class="ti ti-building-community"></i></div><div><span>Jumlah sekolah terlibat</span><b id="statSchools">0</b></div></div>
+      </div>
+
+      <div class="card">
+        <div class="table-head">
+          <h3>Senarai permohonan</h3>
+          <div class="filters">
+            <div class="input"><i class="ti ti-search"></i><input type="text" id="fCari" placeholder="Cari nama / sekolah / no permit"></div>
+            <div class="input" id="fDaerahWrap"><i class="ti ti-map-2"></i><select id="fDaerah"><option value="">Semua daerah</option></select></div>
+            <div class="input"><i class="ti ti-category"></i><select id="fKategori"><option value="">Semua kategori</option><option>RENDAH</option><option>MENENGAH</option></select></div>
+          </div>
+        </div>
+        <div id="tableLoader" class="loader-row hidden"><span class="loader"></span> Memuatkan data...</div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>No permit</th><th>Nama penuh</th><th>Sekolah</th><th>Daerah</th>
+                <th>Tarikh mula</th><th>Tarikh tamat</th><th class="c">Status</th><th class="c">Permit</th>
+              </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="charts">
+        <div class="card"><h3>Taburan mengikut daerah</h3><div class="chart-box"><canvas id="chartDaerah"></canvas></div></div>
+        <div class="card"><h3>Pecahan kategori sekolah</h3><div class="chart-box"><canvas id="chartKategori"></canvas></div></div>
+      </div>
+
+      <!-- Tetapan: JPN sahaja -->
+      <div class="card hidden" id="tetapanCard">
+        <div class="sec-head"><span class="sec-no"><i class="ti ti-settings"></i></span><h3>Tetapan nombor permit</h3></div>
+        <p class="hint">Permohonan seterusnya akan menerima nombor <b>Nombor Terakhir + 1</b>. Tukar kepada <b>0</b> untuk mula semula dari 0001.</p>
+        <div class="tetapan-row">
+          <div class="field">
+            <label for="nomborTerakhir">Nombor terakhir</label>
+            <div class="input"><i class="ti ti-hash"></i><input type="number" id="nomborTerakhir" min="0" step="1"></div>
+          </div>
+          <button class="btn btn-dark" id="btnSimpanTetapan"><i class="ti ti-device-floppy"></i> Simpan</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ================= POP-UP CETAK PERMIT ================= -->
+<div class="modal hidden" id="modalCetak">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3><i class="ti ti-printer"></i> Cetak permit</h3>
+      <button class="icon-btn" id="btnTutupModal" aria-label="Tutup"><i class="ti ti-x"></i></button>
+    </div>
+    <div class="modal-info">
+      <div><span>Nama</span><b id="mNama">-</b></div>
+      <div><span>No permit</span><b id="mNoPermit">-</b></div>
+    </div>
+    <div class="field">
+      <label for="mBayaran">Bayaran (RM) <span class="req">*</span></label>
+      <div class="input"><i class="ti ti-cash"></i><input type="number" id="mBayaran" min="0" step="0.01"></div>
+    </div>
+    <div class="field">
+      <label for="mNoPermitKerja">No permit kerja <span class="opt">(jika berkenaan)</span></label>
+      <div class="input"><i class="ti ti-file-certificate"></i><input type="text" id="mNoPermitKerja"></div>
+    </div>
+    <div class="field">
+      <label for="mTarikhPermitKerja">Tarikh kesahan permit kerja <span class="opt">(jika berkenaan)</span></label>
+      <div class="input"><i class="ti ti-calendar"></i><input type="date" id="mTarikhPermitKerja"></div>
+    </div>
+    <div class="err" id="mErr"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="btnBatalCetak">Batal</button>
+      <button class="btn btn-dark" id="btnSahkanCetak"><i class="ti ti-printer"></i> Jana permit</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SKRIP ================= -->
+<script src="https://cdn.jsdelivr.net/npm/izitoast@1.4.0/dist/js/iziToast.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/borang.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
